@@ -9,7 +9,7 @@
 ## ダウンロード・導入
 
 - ダウンロード: [RO-Module.zip](https://github.com/isonya-tools/ro-module/releases/latest/download/RO-Module.zip)
-- 導入方法・更新方法: https://isonya-tools.web.app/module/guide.html
+- インストール(Chrome ウェブストア): https://chromewebstore.google.com/detail/ro-module/hlfdnkhofkibgipmgffpmoocjjealoph
 
 作者: いそにゃ（[いそにゃ開発ツール集](https://isonya-tools.web.app/)）
 
